@@ -8,19 +8,29 @@ Welcome to the API-Project-AirBnB wiki!
 
 
 # Redux State Shape - Pseudocode
-<!-- store = {
+```js
+store = {
     session: {},
     spots: {
-        ...normalizedData, optionalOrderedList: []
+        spotId: {
+            spotData,
+            reviews:{
+                reviewId: {
+                        reviewData,
+                        user: {userData for who reviewed}
+                    }
+            },
+            images: {normalizedImageData}
         },
-    reviewsForOneSpot: {
-        ...normalizedData, optionalOrderedList: []
-        },
+        optionalOrderedList: []
+    }
     bookings: {
-        ...normalizedData, optionalOrderedList: []
+        bookingId: {
+            bookingData,
+            user: {userData of user that booked}.
+            spot: {spotData for the booking}
         },
-    images: {
-        ...normalizedData, optionalOrderedList: []
-        }
-} -->
-```js
+        optionalOrderedList: []
+    }
+}
+```
