@@ -8,6 +8,7 @@ Welcome to the API-Project-AirBnB wiki!
 
 
 # Redux State Shape - Pseudocode
+``
 store = {
     session: {},
     spots: {
@@ -32,3 +33,4 @@ store = {
         optionalOrderedList: []
     }
 }
+``
