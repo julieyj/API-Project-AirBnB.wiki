@@ -37,7 +37,7 @@ store = {
 
 # Features List
 
-## Feature: Spots - Full CRUD
+## Feature: Spots - Full CRUD Required
 * Get all Spots
 * Get all Spots owned by the Current User
 * Get details of a Spot from an id
